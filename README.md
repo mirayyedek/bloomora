@@ -1,16 +1,28 @@
-# React + Vite
+# Bloomora — Emotion Garden
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A calm, mobile-first web application where users can record their emotions and memories in a soothing garden atmosphere, review their emotional patterns over time, keep meaningful moments, and symbolically bury unwanted ones.
 
-Currently, two official plugins are available:
+**Live Demo:** [https://bloomora-lovat.vercel.app](https://bloomora-lovat.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Emotion & Memory Logging:** Record daily feelings and personal notes in a quiet, distraction-free interface.
+- **Visual Garden & Time Filters:** Track emotional entries across Weekly, Monthly, and All-Time views, alongside dedicated Garden, Map, and Suggestions tabs.
+- **Symbolic Memory Burial:** Let go of unwanted thoughts by burying entries while preserving memories you want to keep.
+- **Browser Persistence:** Stores user entries locally via `localStorage` so data remains available across page refreshes with no sign-up required.
+- **Mobile-First Layout:** Designed as a clean, responsive mobile experience accessible directly from the browser.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+- **Frontend:** React 19, Vite 8
+- **Styling & Icons:** Tailwind CSS 3, Lucide React
+- **State & Storage:** Browser `localStorage`
+- **Deployment:** Vercel (Continuous Deployment via GitHub)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run Locally
+
+```bash
+git clone https://github.com/mirayyedek/bloomora.git
+cd bloomora
+npm install
+npm run dev
